@@ -1,0 +1,159 @@
+body {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   min-height: 100vh;
+   height: auto;
+   display: flex;
+   flex-direction: column;
+}
+
+
+
+.heading {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   height: 15%;
+   background-color: #faf6ee;
+   color: #a4beeb;
+   font-family: 'Montserrat', sans-serif;
+   font-size: 50px;
+   font-weight: 800;
+   margin: 20px 0;
+   padding: 0;
+   vertical-align: baseline;
+   user-select: none;
+   caret-color: transparent;
+}
+
+.shelf {
+   flex: 1;
+   padding-top: 30px;
+   background-color: #e7d1ba;
+   display: grid;
+   grid-template-columns: repeat(auto-fill, minmax(200px, 200px));
+   gap: 20px;
+   justify-content: center;
+   /* clip-path: shape(from 0 100%, vline to 0, curve to 3.19% 46px with 2.13% 36px, curve to 5.32% 53px with 4.26% 56px, curve to 7.45% 39.5px with 6.38% 50px, curve to 9.57% 23.5px with 8.51% 29px, curve to 11.7% 40px with 10.64% 18px, curve to 13.83% 59px with 12.77% 62px, curve to 15.96% 30px with 14.89% 56px, curve to 18.09% 14.5px with 17.02% 4px, curve to 20.21% 20.5px with 19.15% 25px, curve to 22.34% 19px with 21.28% 16px, curve to 24.47% 31px with 23.4% 22px, curve to 26.6% 45.5px with 25.53% 40px, curve to 28.72% 50px with 27.66% 51px, curve to 30.85% 49.5px with 29.79% 49px, curve to 32.98% 38px with 31.91% 50px, curve to 35.11% 22px with 34.04% 26px, curve to 37.23% 40px with 36.17% 18px, curve to 39.36% 33.5px with 38.3% 62px, curve to 41.49% 33px with 40.43% 5px, curve to 43.62% 60px with 42.55% 61px, curve to 45.74% 42px with 44.68% 59px, curve to 47.87% 42.5px with 46.81% 25px, curve to 50% 33.5px with 48.94% 60px, curve to 52.13% 28px with 51.06% 7px, curve to 54.26% 45.5px with 53.19% 49px, curve to 56.38% 40.5px with 55.32% 42px, curve to 58.51% 31px with 57.45% 39px, curve to 60.64% 42px with 59.57% 23px, curve to 62.77% 57.5px with 61.7% 61px, curve to 64.89% 33.5px with 63.83% 54px, curve to 67.02% 38px with 65.96% 13px, curve to 69.15% 42px with 68.09% 63px, curve to 71.28% 37px with 70.21% 21px, curve to 73.4% 56.5px with 72.34% 53px, curve to 75.53% 53px with 74.47% 60px, curve to 77.66% 27.5px with 76.6% 46px, curve to 79.79% 8.5px with 78.72% 9px, curve to 81.91% 29.5px with 80.85% 8px, curve to 84.04% 38.5px with 82.98% 51px, curve to 86.17% 33px with 85.11% 26px, curve to 88.3% 37.5px with 87.23% 40px, curve to 90.43% 25px with 89.36% 35px, curve to 92.55% 9px with 91.49% 15px, curve to 94.68% 12px with 93.62% 3px, curve to 96.81% 27.5px with 95.74% 21px, curve to 100% 0 with 97.87% 34px, vline to 100%, hline to 0); */
+}
+
+.book {
+
+   text-align: center;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   height: 280px;
+   width: 200px;
+   border: none;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  transform: 0.25 ease;
+   border-radius: 5px;
+   box-sizing: border-box;
+   padding: 15px;
+   margin: 15px;
+   font-family: 'Montserrat', sans-serif;
+}
+.book:hover {
+   transform: translateY(-6px);
+   box-shadow:0 14px 28px rgba(0,0,0,0.25) ;
+}
+
+.addNew {
+   border: 2px solid #24b4fb;
+   background-color: #24b4fb;
+   border-radius: 0.9em;
+   cursor: pointer;
+   padding: 0.8em 1.2em 0.8em 1em;
+   transition: all ease-in-out 0.2s;
+   font-size: 25px;
+   color: #fff;
+   font-weight: 600;
+
+}
+
+.addNew:hover {
+   background-color: #0071e2;
+}
+
+.popup {
+   position: fixed;
+   inset: 0;
+   z-index: 999;
+   background: rgba(0, 0, 0, 0.5);
+   display: none;
+   align-items: center;
+   justify-content: center;
+}
+
+.active {
+   display: flex;
+}
+
+.popup-card {
+   background: white;
+   padding: 25px;
+   border-radius: 12px;
+   width: 300px;
+   font-family: 'Montserrat', sans-serif;
+   display: flex;
+   flex-direction: column;
+   gap: 12px;
+   animation: scaleIn 0.2s ease;
+}
+
+@keyframe scaleIn {
+   from {
+      transform: scale(0.9);
+      opacity: 0;
+   }
+
+   to {
+      transform: scale(1);
+      opacity: 1;
+   }
+}
+
+.popup-card input {
+   padding: 8px;
+   border-radius: 6px;
+   border: 1px solid #ccc;
+}
+
+.popup-actions {
+   display: flex;
+   justify-content: space-between;
+   margin-top: 10px;
+}
+
+
+.btn {
+   padding: 8px 14px;
+   border: none;
+   border-radius: 6px;
+   cursor: pointer;
+}
+
+
+.btn.add {
+   background: #24b4fb;
+   color: white;
+}
+
+.btn.cancel {
+   background: #ddd;
+}
+
+.checkbox-row {
+   display: flex;
+   align-items: center;
+   gap: 8px;
+   font-size: 14px;
+}
+
+.status {
+   font-size: 12px;
+   opacity: 0.8;
+}

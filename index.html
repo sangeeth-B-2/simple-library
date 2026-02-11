@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>library new</title>
+    <link rel="stylesheet" href="newlib.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <div class="heading">
+        <span> NEW LIBRARY</span>
+    </div>
+    <div class="shelf" id="shelf">
+        <div class="book" style="background-color: #738290;">
+            <button class="addNew" id="openPopup">+</button>
+        </div>
+        <div class="popup" id="popup">
+            <div class="popup-card">
+                <h3>ADD NEW BOOK DETAILS BELOW</h3>
+
+                <input type="text" name="title" id="title" placeholder="BOOK TITLE">
+                <input type="text" id="author" placeholder="AUTHOR NAME">
+                <input type="number" id="pages" placeholder="NO. OF PAGES">
+
+                <label class="checkbox-row">
+                    <input type="checkbox" id="read" />
+                    Mark as read
+                </label>
+                <div class="popup-actions">
+                    <button class="btn cancel" id="closePopup">cancel</button>
+                    <button class="btn add" id="addNewCard">add</button>
+                </div>
+            </div>
+        </div>
+        <div class="book "style="background-color: #D28A8C;">
+            <h3>DOPAMINE DETOX</h3>
+            <h4>THIBAUTT MEURISSE</h4>
+            <h5>68</h5>
+            <span class="status">✅ Read</span>
+        </div>
+        <div class="book " style="background-color: #ffcbe1;">
+            <h3>GAME ON</h3>
+            <h4>JANET EVANOVICH</h4>
+            <h5>309</h5>
+            <span class="status">📖 Not read</span>
+        </div>
+        <div class="book " style="background-color: #d6e5bd;">
+            <h3>1984</h3>
+            <h4>GEORGE ORWELL</h4>
+            <h5>379</h5>
+            <span class="status">📖 Not read</span>
+        </div>
+        <div class="book "style="background-color: #F9E1A8;">
+            <h3>PICTURE OF DORAIN GRAY</h3>
+            <h4>OSCAR WILDE</h4>
+            <h5>264</h5>
+            <span class="status">📖 Not read</span>
+        </div>
+        <div class="book "style="background-color: #DCCCEC;">
+            <h3>DOPAMINE DETOX</h3>
+            <h4>THIBAUTT MEURISSE</h4>
+            <h5>68</h5>
+            <span class="status">✅ Read</span>
+        </div>
+    </div>
+    <script src="newlib.js"></script>
+</body>
+
+</html>
